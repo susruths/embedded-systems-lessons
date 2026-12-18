@@ -29,8 +29,8 @@ sections: all
 	$(OBJDUMP) -h $(BUILD)/$(PROJECT).elf
 
 # Boot in QEMU (Ctrl+T then X to exit)
-run: all
-	qemu-system-arm -M lm3s6965evb -nographic -echr 0x14 -kernel $(BUILD)/$(PROJECT).elf
+#run: all
+#	qemu-system-arm -M lm3s6965evb -nographic -echr 0x14 -kernel $(BUILD)/$(PROJECT).elf
 
 # Halt at reset vector for GDB inspection (target remote :1234)
 debug: all
